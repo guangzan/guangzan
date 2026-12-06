@@ -18,6 +18,7 @@ Full-stack engineer building tools for agents and the web. I work across TypeScr
 
 ## Projects
 
+- **[XinHao](https://github.com/guangzan/xinhao)** — State management for WeChat Mini Programs, powered by alien-signals.
 - **[Magpie Gateway Admin](https://github.com/guangzan/magpie-gateway-admin)** — Multi-user management for the magpie gateway.
 - **[Lexlight](https://github.com/guangzan/Lexlight)** — Lexlight is a syntax-highlighting library for Apple platforms.
 - **[Things AI](https://github.com/guangzan/things-ai)** — An AI-first Things 3 CLI and MCP server for macOS, with typed queries and safe writes.
@@ -28,7 +29,6 @@ Full-stack engineer building tools for agents and the web. I work across TypeScr
 - **[termbio](https://github.com/guangzan/termbio)** — A CLI tool that prints a personal information card in the terminal.
 - **[Tona](https://github.com/guangzan/tona)** — A modern skin development framework for CNBlogs, with a Vite toolchain, typed options, and 30+ plugins.
 - **[Tinytab](https://github.com/guangzan/tinytab)** — A browser new-tab extension built with Vue 3, TypeScript, Vite, and Naive UI.
-- **[Xinhao](https://github.com/guangzan/xinhao)** — State management for WeChat Mini Programs, powered by alien-signals.
 
 ## Contributions
 
