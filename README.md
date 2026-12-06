@@ -28,6 +28,7 @@ Full-stack engineer building tools for agents and the web. I work across TypeScr
 - **[termbio](https://github.com/guangzan/termbio)** — A CLI tool that prints a personal information card in the terminal.
 - **[Tona](https://github.com/guangzan/tona)** — A modern skin development framework for CNBlogs, with a Vite toolchain, typed options, and 30+ plugins.
 - **[Tinytab](https://github.com/guangzan/tinytab)** — A browser new-tab extension built with Vue 3, TypeScript, Vite, and Naive UI.
+- **[Xinhao](https://github.com/guangzan/xinhao)** — State management for WeChat Mini Programs, powered by alien-signals.
 
 ## Contributions
 
