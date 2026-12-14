@@ -138,7 +138,7 @@
           data-testid="lang-progress"
           x="0"
           y="0"
-          width="92.83"
+          width="91.74"
           height="8"
           fill="#6f6f6f"
         />
@@ -146,9 +146,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="92.83"
+          x="91.74"
           y="0"
-          width="51.37"
+          width="53.22"
           height="8"
           fill="#8b8b8b"
         />
@@ -156,9 +156,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="144.2"
+          x="144.95999999999998"
           y="0"
-          width="51.37"
+          width="48.63"
           height="8"
           fill="#d2d2d2"
         />
@@ -166,9 +166,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="195.57"
+          x="193.58999999999997"
           y="0"
-          width="28.71"
+          width="29.74"
           height="8"
           fill="#717171"
         />
@@ -176,9 +176,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="224.28"
+          x="223.32999999999998"
           y="0"
-          width="18.09"
+          width="19.02"
           height="8"
           fill="#afafaf"
         />
@@ -186,19 +186,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="242.37"
+          x="242.35"
           y="0"
-          width="13.27"
-          height="8"
-          fill="#707070"
-        />
-      
-        <rect
-          mask="url(#rect-mask)"
-          data-testid="lang-progress"
-          x="245.64000000000001"
-          y="0"
-          width="12.2"
+          width="14.25"
           height="8"
           fill="#454545"
         />
@@ -206,11 +196,21 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="247.84"
+          x="246.6"
           y="0"
-          width="12.16"
+          width="12.24"
           height="8"
           fill="#9b9b9b"
+        />
+      
+        <rect
+          mask="url(#rect-mask)"
+          data-testid="lang-progress"
+          x="248.84"
+          y="0"
+          width="11.17"
+          height="8"
+          fill="#707070"
         />
       
       
@@ -219,56 +219,56 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#6f6f6f" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TypeScript 37.13%
+        TypeScript 36.69%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#8b8b8b" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Go 20.55%
+        Go 21.29%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms">
       <circle cx="5" cy="6" r="5" fill="#d2d2d2" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JavaScript 20.55%
+        JavaScript 19.45%
       </text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms">
       <circle cx="5" cy="6" r="5" fill="#717171" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Swift 11.48%
+        Swift 11.90%
       </text>
     </g>
   </g></g><g transform="translate(150, 0)"><g transform="translate(0, 0)">
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#afafaf" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Rust 7.24%
+        Rust 7.61%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms">
-      <circle cx="5" cy="6" r="5" fill="#707070" />
+      <circle cx="5" cy="6" r="5" fill="#454545" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        SCSS 1.31%
+        CSS 1.70%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms">
-      <circle cx="5" cy="6" r="5" fill="#454545" />
+      <circle cx="5" cy="6" r="5" fill="#9b9b9b" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        CSS 0.88%
+        Vue 0.89%
       </text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms">
-      <circle cx="5" cy="6" r="5" fill="#9b9b9b" />
+      <circle cx="5" cy="6" r="5" fill="#707070" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Vue 0.86%
+        SCSS 0.47%
       </text>
     </g>
   </g></g>
